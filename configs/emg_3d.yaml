@@ -1,0 +1,63 @@
+cond_mode: emg_3d
+seed: 123
+num_channels: 8
+num_angles: 20
+num_forces: 9
+num_frames: 32
+num_frequencies: 64
+window_length: 256
+hop_length: 32
+hop_length_test: 8
+lr: 1.0e-4
+batch_size: 128
+num_epochs: 200
+weight_decay: 1.0e-4
+progress_interval: 0.1
+u_loss_weight: 1.0
+v_loss_weight: 1.0
+recon_loss_weight: 0.0
+adaptive_loss: true
+norm_p: 1.0
+norm_eps: 0.01
+warmup_epochs: 0
+freeze_encoder: false
+eval_K: [1, 2]
+p_mean: -0.4
+p_std: 1.0
+data_proportion: 0.5
+cond_dim: 256
+time_dim: 64
+hidden_dim: 512
+num_blocks: 4
+encoder_kind: coord
+emg_attention: coord
+emg_se_reduction: 4
+pose_feat_dim: 256
+temporal_pose: true
+temporal_diff: true
+pose3d_num_frames: 8
+temporal_tcn_blocks_3d: 2
+temporal_tcn_kernel_3d: 3
+temporal_gru_hidden: 256
+temporal_gru_layers: 1
+ema_enabled: true
+ema_decay: 0.9999
+ema_warmup: true
+train_data_path: /data/FlowForce/data1_Neurips2024/Dataset
+eval_data_path: /data/FlowForce/data1_Neurips2024/Dataset
+model_path: work_dir/iMF_imf_emg_3d_temporal
+checkpoint_suffix: _IMF_EMG3D.pth
+augment_enabled: true
+augment:
+  emg_noise_sigma_rms: 0.02
+  emg_gain_range: [0.9, 1.1]
+  emg_drift_freq_hz: [0.5, 2.0]
+  emg_drift_amp_rms: 0.03
+  p_chan_dropout: 0.05
+  pose_sigma_deg: 1.5
+mixup_enabled: true
+mixup:
+  alpha: 0.4
+  p_mixup: 0.75
+  cross_session_only: true
+preload_data: true
