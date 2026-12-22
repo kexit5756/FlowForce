@@ -1,0 +1,8 @@
+Follow-up | synthetic only | seeds 41-44 | 128 pairs per condition
+Deviation from clean predictions, normalized units. Last column = action rate.
+Condition         Keep   Max RMS  Ratio only    Paired    Gated     Rate
+clean           0.000000  0.028334  0.000000  0.026930  0.000000  0.000000
+strong          0.065781  0.024889  0.024889  0.042401  0.035763  0.648438
+weak            0.023666  0.032489  0.019984  0.032302  0.022062  0.117188
+onset           0.000000  0.045742  0.033645  0.043558  0.043558  0.906250
+onset+fault     0.052671  0.031218  0.031218  0.051546  0.051546  0.953125

@@ -1,0 +1,9 @@
+Synthetic challenge | seeds 61-64 | 128 pairs per condition
+MAE relative to clean model output. Rate = fraction changed by final rule.
+Condition         Keep     Ratio      Gate   Relative    Hybrid      Rate
+clean           0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+strong          0.061026  0.020485  0.030987  0.020485  0.020485  1.000000
+weak            0.025911  0.019066  0.020849  0.017946  0.018301  0.453125
+onset           0.000000  0.036182  0.044886  0.000000  0.000000  0.000000
+onset+fault     0.052599  0.031766  0.054380  0.031766  0.033456  0.820312
+local onset     0.000000  0.037178  0.017539  0.037178  0.037178  1.000000

@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pretrained model and synthetic fault test</title>
+<style>body{margin:42px;background:#102433;color:#e3f0f4;font:21px system-ui}h1{font-size:32px;color:#7ae6c6}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:19px/1.55 Menlo,monospace}</style>
+<h1>Pretrained model and synthetic fault test</h1><pre>FlowForce | CPU | Python 3.12.14 | torch 2.5.1
+IMF_EMG.pth   EMA strict load PASS   parameters: 4760376
+Synthetic inputs only. No PiMForce labels or benchmark claims.
+Eq.6  PASS   K=1 equals noise - u     output (2, 9, 32)
+Seeds 1000 / 1001   mean absolute prediction difference = 0.116974
+Eq.1-5 PASS  interpolation / JVP / backward   finite gradient tensors: 79
+Fault probe: 128 pairs | 8 channels | 24 overlap + 8 new frames | margin 5%
+Deviation from clean MODEL OUTPUT (lower is better, not force error)
+Unchanged                  0.062098
+Paired noise               0.038224
+Independent noise          0.043025
+Max RMS replacement        0.020513
+Correct channel rate       0.414062
+Repair rate                0.875000
+Clean false repair rate    0.796875
+Per-seed paired minus unchanged: [-0.023132, -0.01607, -0.023567, -0.032728]
+Follow-up | synthetic only | seeds 41-44 | 128 pairs per condition
+Deviation from clean predictions, normalized units. Last column = action rate.
+Condition         Keep   Max RMS  Ratio only    Paired    Gated     Rate
+clean           0.000000  0.028334  0.000000  0.026930  0.000000  0.000000
+strong          0.065781  0.024889  0.024889  0.042401  0.035763  0.648438
+weak            0.023666  0.032489  0.019984  0.032302  0.022062  0.117188
+onset           0.000000  0.045742  0.033645  0.043558  0.043558  0.906250
+onset+fault     0.052671  0.031218  0.031218  0.051546  0.051546  0.953125
+Synthetic challenge | seeds 61-64 | 128 pairs per condition
+MAE relative to clean model output. Rate = fraction changed by final rule.
+Condition         Keep     Ratio      Gate   Relative    Hybrid      Rate
+clean           0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+strong          0.061026  0.020485  0.030987  0.020485  0.020485  1.000000
+weak            0.025911  0.019066  0.020849  0.017946  0.018301  0.453125
+onset           0.000000  0.036182  0.044886  0.000000  0.000000  0.000000
+onset+fault     0.052599  0.031766  0.054380  0.031766  0.033456  0.820312
+local onset     0.000000  0.037178  0.017539  0.037178  0.037178  1.000000</pre></html>

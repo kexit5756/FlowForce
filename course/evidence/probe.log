@@ -1,0 +1,16 @@
+FlowForce | CPU | Python 3.12.14 | torch 2.5.1
+IMF_EMG.pth   EMA strict load PASS   parameters: 4760376
+Synthetic inputs only. No PiMForce labels or benchmark claims.
+Eq.6  PASS   K=1 equals noise - u     output (2, 9, 32)
+Seeds 1000 / 1001   mean absolute prediction difference = 0.116974
+Eq.1-5 PASS  interpolation / JVP / backward   finite gradient tensors: 79
+Fault probe: 128 pairs | 8 channels | 24 overlap + 8 new frames | margin 5%
+Deviation from clean MODEL OUTPUT (lower is better, not force error)
+Unchanged                  0.062098
+Paired noise               0.038224
+Independent noise          0.043025
+Max RMS replacement        0.020513
+Correct channel rate       0.414062
+Repair rate                0.875000
+Clean false repair rate    0.796875
+Per-seed paired minus unchanged: [-0.023132, -0.01607, -0.023567, -0.032728]
