@@ -146,9 +146,11 @@ def _evaluate_with_arrays(model, args, logger, epoch, inference_seed=None):
             [np.stack(bucket['force_gt_session'][s], axis=0) for s in range(len(session_ids))], axis=0,
         )
         err2 = (force_pred_all - force_gt_all) ** 2
+        # 附录 S2 写作逐区域中心化。此处保留原作者全局均值，另用 course/check_metrics.py 对照。
         gt_mean = force_gt_all.mean()
         dev2 = (force_gt_all - gt_mean) ** 2
 
+        # 附录 S1 的归一化上限为 2.5，下面两项均以百分数报告。
         nrmse = 100.0 * np.sqrt(err2.mean()) / 2.5
         r2 = 100.0 * (1.0 - err2.sum() / dev2.sum())
         nrmse_file = 100.0 * np.sqrt(err2.mean((0, 2, 3))) / 2.5

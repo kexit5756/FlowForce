@@ -23,6 +23,7 @@ class ConditionalIMeanFlowModel(nn.Module):
 
     def forward(self, emg, z_t, t, r):
         cond = self.backbone.encode_condition(emg)
+        # 式 (3) 区间长度 h 与 t 分别编码，双头按 u（区间平均）、v（瞬时）返回。
         h = t - r
         z_flat = z_t.reshape(z_t.shape[0], -1)
         x = torch.cat([z_flat, cond, self.t_embed(t), self.h_embed(h)], dim=1)

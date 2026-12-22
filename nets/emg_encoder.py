@@ -118,6 +118,7 @@ class EMGNetPlus(nn.Module):
             return_complex=True,
         ).abs()
         x = x.view(batch_size, self.num_channels, x.size(1), x.size(2))
+        # 附录 A 的单边 STFT 先产生 129 个频点，emg.yaml 指定保留前 64 个。
         x = x.transpose(2, 3)[..., : self.num_frequencies]
         x = torch.log(x + 1e-6)
 

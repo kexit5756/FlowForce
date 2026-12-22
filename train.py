@@ -83,7 +83,9 @@ def sample_training_triplet(force, p_mean=-0.4, p_std=1.0, data_proportion=0.5):
     r = torch.where(fm_mask, t, r)
     noise = torch.randn_like(force)
     t_view = t.view(-1, 1, 1)
+    # 式 (1) 在真实力和标准高斯噪声之间插值。t=0 是力，t=1 是噪声。
     z_t = (1.0 - t_view) * force + t_view * noise
+    # 式 (2) 沿插值路径求导得到监督目标，符号与生成方向相反。
     target_v = noise - force
     return z_t, target_v, t, r
 
@@ -99,6 +101,7 @@ def jvp_u(model, emg, z_t, t, r, v_for_jvp):
         u, _ = _model_uv(model, emg, z, tt, rr)
         return u
 
+    # 式 (4) 对 (z,t,r) 沿 (v,1,0) 做 JVP，固定区间左端点 r。
     _, du = torch.autograd.functional.jvp(
         u_only,
         (z_t, t, r),
@@ -117,6 +120,7 @@ def generate_pressure(model, emg, args, K=1):
         t_cur = t_steps[i].expand(B)
         t_next = t_steps[i + 1].expand(B)
         u, _ = _model_uv(model, emg, z_t, t_cur, t_next)
+        # 式 (6) 反向更新。K=1 时只用区间平均速度 u，初值决定随机样本。
         z_t = z_t - (t_steps[i] - t_steps[i + 1]) * u
     return z_t
 
@@ -199,7 +203,9 @@ def train(model, dataloader, optimizer, scheduler, args, logger, epoch,
         u, v = _model_uv(model, emg, z_t, t, r)
         du = jvp_u(model, emg, z_t, t, r, v.detach())
         h = (t - r).view(-1, 1, 1)
+        # 式 (5) 只截断总导数的梯度，u 仍参与反向传播。h=0 时变成直接速度监督。
         V = u + h * du.detach()
+        # 式 (2)、(5) 的实现还可按样本误差自适应加权，纯肌电配置默认开启。
         if getattr(args, "adaptive_loss", False):
             loss_u = adaptive_mse(
                 V, target_v,
@@ -214,6 +220,7 @@ def train(model, dataloader, optimizer, scheduler, args, logger, epoch,
         else:
             loss_u = F.mse_loss(V, target_v)
             loss_v = F.mse_loss(v, target_v)
+        # 式 (7) 的有限模型类比。这里用瞬时速度还原力，默认重建损失权重为零。
         force_pred = z_t - t.view(-1, 1, 1) * v
         recon_loss = F.mse_loss(force_pred, force)
         loss = (
