@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-22",
+  "topic": "electromyography force estimation",
+  "providers": [
+    "europepmc",
+    "crossref"
+  ],
+  "target": "FGRNOD",
+  "steps": [
+    {
+      "id": 1,
+      "parent": 0,
+      "action": "draft",
+      "query": "electromyography force estimation",
+      "hits": [
+        [
+          0.7071,
+          "L16"
+        ],
+        [
+          0.6124,
+          "A2"
+        ],
+        [
+          0.5222,
+          "L17"
+        ],
+        [
+          0.5,
+          "P2"
+        ],
+        [
+          0.4804,
+          "L19"
+        ],
+        [
+          0.4629,
+          "P1"
+        ]
+      ],
+      "new": [
+        "L16",
+        "A2",
+        "L17",
+        "P2",
+        "L19",
+        "P1"
+      ],
+      "missing": [
+        "R",
+        "N",
+        "O",
+        "D"
+      ],
+      "fetched": [
+        "L10",
+        "L11",
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "L16",
+        "L17",
+        "L18",
+        "L19"
+      ],
+      "errors": []
+    },
+    {
+      "id": 2,
+      "parent": 1,
+      "action": "gap N",
+      "query": "common random numbers paired simulation",
+      "hits": [
+        [
+          0.6325,
+          "L25"
+        ],
+        [
+          0.5423,
+          "P5"
+        ],
+        [
+          0.5071,
+          "L26"
+        ],
+        [
+          0.4961,
+          "L21"
+        ],
+        [
+          0.4743,
+          "L27"
+        ],
+        [
+          0.1581,
+          "L24"
+        ]
+      ],
+      "new": [
+        "L25",
+        "P5",
+        "L26",
+        "L21",
+        "L27",
+        "L24"
+      ],
+      "missing": [
+        "R",
+        "O",
+        "D"
+      ],
+      "fetched": [
+        "L20",
+        "L21",
+        "L22",
+        "L23",
+        "L24",
+        "L25",
+        "L26",
+        "L27"
+      ],
+      "errors": []
+    },
+    {
+      "id": 3,
+      "parent": 1,
+      "action": "gap R",
+      "query": "electromyography bad channel artifact reconstruction",
+      "hits": [
+        [
+          0.4243,
+          "L35"
+        ],
+        [
+          0.4104,
+          "P3"
+        ],
+        [
+          0.4,
+          "A1"
+        ],
+        [
+          0.3586,
+          "L36"
+        ],
+        [
+          0.3162,
+          "P4"
+        ],
+        [
+          0.2828,
+          "L34"
+        ]
+      ],
+      "new": [
+        "L35",
+        "P3",
+        "A1",
+        "L36",
+        "P4",
+        "L34"
+      ],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [
+        "L28",
+        "L29",
+        "L30",
+        "L31",
+        "L32",
+        "L33",
+        "L34",
+        "L35",
+        "L36",
+        "L37"
+      ],
+      "errors": []
+    }
+  ],
+  "records": [
+    [
+      "P1",
+      "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching",
+      "https://arxiv.org/abs/2612.05279v2",
+      "sEMG hand force conditional flow matching stochastic generator",
+      "肌电条件下生成多区域力样本，采用双速度头。见式 1–6。",
+      [
+        "F",
+        "G"
+      ]
+    ],
+    [
+      "P5",
+      "Using Common Random Numbers in Health Care Cost-Effectiveness Simulation Modeling",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725537/",
+      "shared noise paired comparison common random numbers variance reduction",
+      "模拟方案之间使用共同随机数，配对降低方差的思想早已存在。",
+      [
+        "N"
+      ]
+    ],
+    [
+      "P2",
+      "Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a01e69aa9c3c61fcb40ea378e71fc780-Abstract-Conference.html",
+      "sEMG hand force pose pressure estimation",
+      "结合肌电与姿态预测手部压力，提供 D1 基准。",
+      [
+        "F"
+      ]
+    ],
+    [
+      "P3",
+      "Detection and Reconstruction of Poor-Quality Channels in High-Density EMG Array Measurements",
+      "https://www.mdpi.com/1424-8220/23/10/4759",
+      "sEMG fault bad channel interpolation reconstruction adjacent electrode",
+      "对高密度 EMG 进行坏通道检测与插值重建，见摘要及方法。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "A1",
+      "US11331045B1 · Systems and methods for mitigating neuromuscular signal artifacts",
+      "https://patents.google.com/patent/US11331045B1/en",
+      "sEMG artifact fault bad channel mitigation electrode replacement neighboring sensors interpolation",
+      "说明书图 2 附近描述检测伪迹、滤波或邻近信号替代，须继续核查权利要求。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "P4",
+      "A real-time, practical sensor fault-tolerant module for robust EMG pattern recognition",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342209/",
+      "sEMG fault bad channel outlier detection recovery LDA",
+      "异常检测、排除受污染输入、快速重训分类器，见摘要。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "L16",
+      "Hand Force Estimation using Electromyography Signals",
+      "https://doi.org/10.1109/robot.2005.1570510",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L25",
+      "Untangling Uncertainty With Common Random Numbers: A Simulation Study",
+      "https://doi.org/10.22360/summersim.2017.scsc.031",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "A2",
+      "WO2024064168A1 · Force estimation from wrist electromyography",
+      "https://patents.google.com/patent/WO2024064168A1/en",
+      "sEMG wrist force estimation electrode spectral",
+      "利用腕部电极信号的时域变化或谱特征估计肌肉力，输出定义与区域接触力有别。",
+      []
+    ],
+    [
+      "L17",
+      "Methodological aspects of SEMG recordings for force estimation – A tutorial and review",
+      "https://doi.org/10.1016/j.jelekin.2009.08.005",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L26",
+      "Using Common Random Numbers with Selection Procedures",
+      "https://doi.org/10.1142/9789814740180_0012",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L21",
+      "Paired Quantum Trajectories: Common Random Numbers for Protocol Selection in Continuously Monitored Quantum Systems",
+      "https://europepmc.org/article/PPR/PPR1310410",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L19",
+      "Hysteresis in the electromyography–force relationship: Toward an optimal model for the estimation of force",
+      "https://doi.org/10.1002/mus.23393",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L27",
+      "Use of common random numbers in comparing alternatives",
+      "https://doi.org/10.1109/wsc.1990.129543",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L35",
+      "Dynamical Embedding of Single-Channel Electroencephalogram for Artifact Subspace Reconstruction",
+      "https://doi.org/10.3390/s24206734",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L36",
+      "Evaluation of Artifact Subspace Reconstruction for Automatic Artifact Components Removal in Multi-Channel EEG Recordings",
+      "https://doi.org/10.1109/tbme.2019.2930186",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L34",
+      "Relevance of motion artifact in electromyography recordings during vibration treatment",
+      "https://doi.org/10.1016/j.jelekin.2008.04.005",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L24",
+      "Efficient stochastic epidemic simulation via the Sellke construction",
+      "https://europepmc.org/article/PPR/PPR1280910",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ]
+  ],
+  "fetched": [
+    [
+      "L10",
+      "A Proof-of-Concept Computational Workflow for Model-Based Estimation of Temporomandibular Joint Loading During Mandibular Movement Using a Kinematics-Driven Generic Musculoskeletal Model.",
+      "https://europepmc.org/article/MED/43156881",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L11",
+      "Fast Muscle-Parameter Calibration Using EMG and Markerless Kinematics for Neuromusculoskeletal Modeling: Application to Hand-Cycling.",
+      "https://europepmc.org/article/MED/41740114",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L12",
+      "A Performance Comparison of Forcemyography and Electromyography in Muscle Force Estimation for Human-Machine Interfaces.",
+      "https://europepmc.org/article/MED/42944406",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L13",
+      "Trustworthy Artificial Intelligence for Electromyography: A Claim-Level Critical Review of Decoding, Generalization, Human–Machine Control, and Clinical Use",
+      "https://europepmc.org/article/PPR/PPR1383170",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L14",
+      "Implementing acromioclavicular and coracoclavicular ligaments with a novel sternoclavicular posterior rotation estimation approach improves agreement between simulated muscle activation and surface electromyography in shoulder musculoskeletal simulation.",
+      "https://europepmc.org/article/MED/42854516",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L15",
+      "Pinching Effort Evaluation Based on Tendon Force Estimation",
+      "https://doi.org/10.5772/22887",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L16",
+      "Hand Force Estimation using Electromyography Signals",
+      "https://doi.org/10.1109/robot.2005.1570510",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L17",
+      "Methodological aspects of SEMG recordings for force estimation – A tutorial and review",
+      "https://doi.org/10.1016/j.jelekin.2009.08.005",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L18",
+      "A self-iteration fatigue compensation model for surface electromyography signals-based dynamic arm force estimation",
+      "https://doi.org/10.1016/j.measurement.2025.119828",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L19",
+      "Hysteresis in the electromyography–force relationship: Toward an optimal model for the estimation of force",
+      "https://doi.org/10.1002/mus.23393",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L20",
+      "GRL-Ref: Constructing Customized Reference Panels for Pig Genotype Imputation Using Graph Representation Learning.",
+      "https://europepmc.org/article/MED/43175941",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L21",
+      "Paired Quantum Trajectories: Common Random Numbers for Protocol Selection in Continuously Monitored Quantum Systems",
+      "https://europepmc.org/article/PPR/PPR1310410",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L22",
+      "Biological replication and differential-expression discovery in longitudinal cancer single-cell studies: An evaluation of naive cell-level inference.",
+      "https://europepmc.org/article/MED/43165522",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L23",
+      "Choosing an Appropriate Outlier-Detection Method When Comparing Institutional Performances in Clinical Audits.",
+      "https://europepmc.org/article/MED/42908499",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L24",
+      "Efficient stochastic epidemic simulation via the Sellke construction",
+      "https://europepmc.org/article/PPR/PPR1280910",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L25",
+      "Untangling Uncertainty With Common Random Numbers: A Simulation Study",
+      "https://doi.org/10.22360/summersim.2017.scsc.031",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L26",
+      "Using Common Random Numbers with Selection Procedures",
+      "https://doi.org/10.1142/9789814740180_0012",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L27",
+      "Use of common random numbers in comparing alternatives",
+      "https://doi.org/10.1109/wsc.1990.129543",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L28",
+      "Preprocessing on the Go: Practices in Gait-Related Mobile EEG.",
+      "https://europepmc.org/article/MED/42347764",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L29",
+      "Return of the GEDAI: Unsupervised EEG Denoising based on Leadfield Filtering",
+      "https://europepmc.org/article/PPR/PPR1096224",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L30",
+      "Machine Learning Decoding of Dystonic States from EEG-LFP Signals in GPi-DBS: A Multimodal Case Study.",
+      "https://europepmc.org/article/MED/43088038",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L31",
+      "Characterising and Minimising Step and Filtering Artifacts in TMS-EEG Recordings",
+      "https://europepmc.org/article/PPR/PPR1209394",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L32",
+      "A novel EEG artifact removal algorithm based on an advanced attention mechanism.",
+      "https://europepmc.org/article/MED/40461599",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L33",
+      "Multi-Channel Surface Electromyography for Simultaneous and Proportional Control of Prostheses",
+      "https://doi.org/10.13052/rp-9788793102361",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L34",
+      "Relevance of motion artifact in electromyography recordings during vibration treatment",
+      "https://doi.org/10.1016/j.jelekin.2008.04.005",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L35",
+      "Dynamical Embedding of Single-Channel Electroencephalogram for Artifact Subspace Reconstruction",
+      "https://doi.org/10.3390/s24206734",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L36",
+      "Evaluation of Artifact Subspace Reconstruction for Automatic Artifact Components Removal in Multi-Channel EEG Recordings",
+      "https://doi.org/10.1109/tbme.2019.2930186",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ],
+    [
+      "L37",
+      "Artifact Subspace Reconstruction (ASR) for electroencephalography artifact removal must be optimized for each unique dataset",
+      "https://doi.org/10.32388/smei50",
+      "",
+      "仅检索到题名，待核对原文。",
+      []
+    ]
+  ],
+  "full": []
+}

@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-22",
+  "topic": "sEMG hand force estimation channel fault",
+  "providers": [],
+  "target": "FGRNOD",
+  "steps": [
+    {
+      "id": 1,
+      "parent": 0,
+      "action": "draft",
+      "query": "sEMG hand force estimation channel fault",
+      "hits": [
+        [
+          0.4714,
+          "P2"
+        ],
+        [
+          0.4364,
+          "P1"
+        ],
+        [
+          0.433,
+          "A2"
+        ],
+        [
+          0.2887,
+          "P4"
+        ],
+        [
+          0.281,
+          "P3"
+        ],
+        [
+          0.2739,
+          "A1"
+        ]
+      ],
+      "new": [
+        "P2",
+        "P1",
+        "A2",
+        "P4",
+        "P3",
+        "A1"
+      ],
+      "missing": [
+        "N",
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    },
+    {
+      "id": 2,
+      "parent": 1,
+      "action": "gap N",
+      "query": "common random numbers paired simulation",
+      "hits": [
+        [
+          0.5423,
+          "P5"
+        ]
+      ],
+      "new": [
+        "P5"
+      ],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    },
+    {
+      "id": 3,
+      "parent": 1,
+      "action": "gap O",
+      "query": "EMG overlapping windows shared noise consistency",
+      "hits": [
+        [
+          0.198,
+          "P5"
+        ]
+      ],
+      "new": [],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    },
+    {
+      "id": 4,
+      "parent": 1,
+      "action": "gap D",
+      "query": "EMG fault mitigation overlapping windows force estimation",
+      "hits": [
+        [
+          0.4009,
+          "A2"
+        ],
+        [
+          0.3273,
+          "P2"
+        ],
+        [
+          0.303,
+          "P1"
+        ],
+        [
+          0.2535,
+          "A1"
+        ],
+        [
+          0.1782,
+          "P4"
+        ],
+        [
+          0.1734,
+          "P3"
+        ]
+      ],
+      "new": [],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    },
+    {
+      "id": 5,
+      "parent": 3,
+      "action": "debug",
+      "query": "consistency emg noise",
+      "hits": [
+        [
+          0.2041,
+          "A2"
+        ],
+        [
+          0.1667,
+          "P2"
+        ],
+        [
+          0.1543,
+          "P1"
+        ]
+      ],
+      "new": [],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    },
+    {
+      "id": 6,
+      "parent": 4,
+      "action": "debug",
+      "query": "emg estimation fault",
+      "hits": [
+        [
+          0.4082,
+          "A2"
+        ],
+        [
+          0.3333,
+          "P2"
+        ],
+        [
+          0.3086,
+          "P1"
+        ],
+        [
+          0.2722,
+          "P4"
+        ],
+        [
+          0.2649,
+          "P3"
+        ],
+        [
+          0.2582,
+          "A1"
+        ]
+      ],
+      "new": [],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    },
+    {
+      "id": 7,
+      "parent": 1,
+      "action": "refine",
+      "query": "channel emg estimation pose pressure",
+      "hits": [
+        [
+          0.5164,
+          "P2"
+        ],
+        [
+          0.3162,
+          "A2"
+        ],
+        [
+          0.239,
+          "P1"
+        ],
+        [
+          0.2108,
+          "P4"
+        ],
+        [
+          0.2052,
+          "P3"
+        ],
+        [
+          0.2,
+          "A1"
+        ]
+      ],
+      "new": [],
+      "missing": [
+        "O",
+        "D"
+      ],
+      "fetched": [],
+      "errors": []
+    }
+  ],
+  "records": [
+    [
+      "P1",
+      "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching",
+      "https://arxiv.org/abs/2612.05279v2",
+      "sEMG hand force conditional flow matching stochastic generator",
+      "肌电条件下生成多区域力样本，采用双速度头。见式 1–6。",
+      [
+        "F",
+        "G"
+      ]
+    ],
+    [
+      "P5",
+      "Using Common Random Numbers in Health Care Cost-Effectiveness Simulation Modeling",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725537/",
+      "shared noise paired comparison common random numbers variance reduction",
+      "模拟方案之间使用共同随机数，配对降低方差的思想早已存在。",
+      [
+        "N"
+      ]
+    ],
+    [
+      "P2",
+      "Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a01e69aa9c3c61fcb40ea378e71fc780-Abstract-Conference.html",
+      "sEMG hand force pose pressure estimation",
+      "结合肌电与姿态预测手部压力，提供 D1 基准。",
+      [
+        "F"
+      ]
+    ],
+    [
+      "P4",
+      "A real-time, practical sensor fault-tolerant module for robust EMG pattern recognition",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342209/",
+      "sEMG fault bad channel outlier detection recovery LDA",
+      "异常检测、排除受污染输入、快速重训分类器，见摘要。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "P3",
+      "Detection and Reconstruction of Poor-Quality Channels in High-Density EMG Array Measurements",
+      "https://www.mdpi.com/1424-8220/23/10/4759",
+      "sEMG fault bad channel interpolation reconstruction adjacent electrode",
+      "对高密度 EMG 进行坏通道检测与插值重建，见摘要及方法。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "A1",
+      "US11331045B1 · Systems and methods for mitigating neuromuscular signal artifacts",
+      "https://patents.google.com/patent/US11331045B1/en",
+      "sEMG artifact fault bad channel mitigation electrode replacement neighboring sensors interpolation",
+      "说明书图 2 附近描述检测伪迹、滤波或邻近信号替代，须继续核查权利要求。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "A2",
+      "WO2024064168A1 · Force estimation from wrist electromyography",
+      "https://patents.google.com/patent/WO2024064168A1/en",
+      "sEMG wrist force estimation electrode spectral",
+      "利用腕部电极信号的时域变化或谱特征估计肌肉力，输出定义与区域接触力有别。",
+      []
+    ]
+  ],
+  "fetched": [],
+  "full": []
+}

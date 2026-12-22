@@ -1,0 +1,6 @@
+$ python course/agent/search.py "electromyography force estimation" --budget 3 --online europepmc crossref --out course/evidence/live
+Trace summary from course/evidence/live/trace.json  | 2026-12-22
+Round 1  electromyography force estimation   +10 titles, 0 errors
+Round 2  common random numbers paired simulation   +8 titles, 0 errors
+Round 3  electromyography bad channel artifact reconstruction   +10 titles, 0 errors
+Online leads: 28   Ranked: 18   Full reviewed matches: []
