@@ -1,0 +1,10 @@
+1 <- 0 draft   score=13  new=P2,P1,A2,P6,A4
+2 <- 0 draft   score= 5  new=P7,P8
+3 <- 0 draft   score= 7  new=P3,P4,A1
+4 <- 0 draft   score= 6  new=P9,P10
+5 <- 1 refine  score= 0  new=-
+6 <- 5 repair  score= 3  new=P5
+7 <- 1 refine  score= 0  new=-
+8 <- 7 repair  score= 0  new=-
+PASS: search tree, source IDs, and exact review bytes
+results/agent/replay.md

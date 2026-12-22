@@ -1,0 +1,7 @@
+[
+ ["P7","Flow Matching for Generative Modeling","https://arxiv.org/abs/2210.02747","conditional flow matching velocity generative","用回归目标学习沿概率路径运动的向量场。",["G"]],
+ ["P8","Mean Flows for One-step Generative Modeling","https://arxiv.org/abs/2505.13447","conditional generative mean velocity one step flow","区间平均速度可用于一步生成，局部关系提供训练信号。",["G"]],
+ ["P9","DeepCache: Accelerating Diffusion Models for Free","https://arxiv.org/abs/2312.00858","diffusion model feature cache acceleration inference reuse","利用时间步之间特征冗余，复用扩散网络的高层特征。",[]],
+ ["P10","DiffVSR: Revealing an Effective Recipe for Taming Robust Video Super-Resolution Against Complex Degradations","https://openaccess.thecvf.com/content/ICCV2025/papers/Li_DiffVSR_Revealing_an_Effective_Recipe_for_Taming_Robust_Video_Super-Resolution_ICCV_2025_paper.pdf#page=4","diffusion video overlap noise reuse temporal consistency","重叠视频片段的初始噪声重排与复用有助于时序一致性。",[]],
+ ["A4","CN116172584B · 一种自适应的多通道肌电信号实时质量评估与检测方法","https://patents.google.com/patent/CN116172584B/zh","sEMG channel quality adaptive threshold electrode fault detection","评估肌电通道质量，以自适应阈值和通道权重参与输出。",["R"]]
+]

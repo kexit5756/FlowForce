@@ -1,0 +1,390 @@
+{
+  "seeds": [
+    "sEMG hand force estimation pressure",
+    "flow matching generative mean velocity",
+    "bad channel EMG fault reconstruction",
+    "diffusion cache feature reuse"
+  ],
+  "budget": 8,
+  "sources": [
+    [
+      "P1",
+      "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching",
+      "https://arxiv.org/abs/2612.05279v2",
+      "sEMG hand force conditional flow matching stochastic generator",
+      "肌电条件下生成多区域力样本，采用双速度头。见式 1–6。",
+      [
+        "F",
+        "G"
+      ]
+    ],
+    [
+      "P2",
+      "Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a01e69aa9c3c61fcb40ea378e71fc780-Abstract-Conference.html",
+      "sEMG hand force pose pressure estimation",
+      "结合肌电与姿态预测手部压力，提供 D1 基准。",
+      [
+        "F"
+      ]
+    ],
+    [
+      "P3",
+      "Detection and Reconstruction of Poor-Quality Channels in High-Density EMG Array Measurements",
+      "https://www.mdpi.com/1424-8220/23/10/4759",
+      "sEMG fault bad channel interpolation reconstruction adjacent electrode",
+      "对高密度 EMG 进行坏通道检测与插值重建，见摘要及方法。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "P4",
+      "A real-time, practical sensor fault-tolerant module for robust EMG pattern recognition",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342209/",
+      "sEMG fault bad channel outlier detection recovery LDA",
+      "异常检测、排除受污染输入、快速重训分类器，见摘要。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "P5",
+      "Using Common Random Numbers in Health Care Cost-Effectiveness Simulation Modeling",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725537/",
+      "shared noise paired comparison common random numbers variance reduction",
+      "模拟方案之间使用共同随机数，配对降低方差的思想早已存在。",
+      [
+        "N"
+      ]
+    ],
+    [
+      "A1",
+      "US11331045B1 · Systems and methods for mitigating neuromuscular signal artifacts",
+      "https://patents.google.com/patent/US11331045B1/en",
+      "sEMG artifact fault bad channel mitigation electrode replacement neighboring sensors interpolation",
+      "说明书图 2 附近描述检测伪迹、滤波或邻近信号替代，须继续核查权利要求。",
+      [
+        "R"
+      ]
+    ],
+    [
+      "A2",
+      "WO2024064168A1 · Force estimation from wrist electromyography",
+      "https://patents.google.com/patent/WO2024064168A1/en",
+      "sEMG wrist force estimation electrode spectral",
+      "利用腕部电极信号的时域变化或谱特征估计肌肉力，输出定义与区域接触力有别。",
+      []
+    ],
+    [
+      "A3",
+      "CN110124194B · 电刺激装置及其电极概率矩阵的校准方法和电刺激系统的肌肉位移传感器校准方法",
+      "https://patents.google.com/patent/CN110124194B/zh",
+      "electrode shift armband calibration sensor displacement",
+      "针对位移更新电极概率矩阵，涉及校准与电刺激。",
+      []
+    ],
+    [
+      "P6",
+      "A Fast and Low-Impact Embedded Orientation Correction Algorithm for Hand Gesture Recognition Armbands",
+      "https://www.mdpi.com/1424-8220/25/7/2188",
+      "sEMG electrode armband shift orientation correction gesture rotation",
+      "腕带方向纠正已有先例，手势分类任务与连续估力有别。",
+      []
+    ],
+    [
+      "P7",
+      "Flow Matching for Generative Modeling",
+      "https://arxiv.org/abs/2210.02747",
+      "conditional flow matching velocity generative",
+      "用回归目标学习沿概率路径运动的向量场。",
+      [
+        "G"
+      ]
+    ],
+    [
+      "P8",
+      "Mean Flows for One-step Generative Modeling",
+      "https://arxiv.org/abs/2505.13447",
+      "conditional generative mean velocity one step flow",
+      "区间平均速度可用于一步生成，局部关系提供训练信号。",
+      [
+        "G"
+      ]
+    ],
+    [
+      "P9",
+      "DeepCache: Accelerating Diffusion Models for Free",
+      "https://arxiv.org/abs/2312.00858",
+      "diffusion model feature cache acceleration inference reuse",
+      "利用时间步之间特征冗余，复用扩散网络的高层特征。",
+      []
+    ],
+    [
+      "P10",
+      "DiffVSR: Revealing an Effective Recipe for Taming Robust Video Super-Resolution Against Complex Degradations",
+      "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_DiffVSR_Revealing_an_Effective_Recipe_for_Taming_Robust_Video_Super-Resolution_ICCV_2025_paper.pdf#page=4",
+      "diffusion video overlap noise reuse temporal consistency",
+      "重叠视频片段的初始噪声重排与复用有助于时序一致性。",
+      []
+    ],
+    [
+      "A4",
+      "CN116172584B · 一种自适应的多通道肌电信号实时质量评估与检测方法",
+      "https://patents.google.com/patent/CN116172584B/zh",
+      "sEMG channel quality adaptive threshold electrode fault detection",
+      "评估肌电通道质量，以自适应阈值和通道权重参与输出。",
+      [
+        "R"
+      ]
+    ]
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "parent": 0,
+      "action": "draft",
+      "query": "sEMG hand force estimation pressure",
+      "hits": [
+        [
+          "P2",
+          0.6455
+        ],
+        [
+          "P1",
+          0.47809
+        ],
+        [
+          "A2",
+          0.47434
+        ],
+        [
+          "P6",
+          0.21082
+        ],
+        [
+          "A4",
+          0.14907
+        ]
+      ],
+      "new": [
+        "P2",
+        "P1",
+        "A2",
+        "P6",
+        "A4"
+      ],
+      "coverage": 3,
+      "score": 13
+    },
+    {
+      "id": 2,
+      "parent": 0,
+      "action": "draft",
+      "query": "flow matching generative mean velocity",
+      "hits": [
+        [
+          "P7",
+          0.67612
+        ],
+        [
+          "P8",
+          0.56569
+        ],
+        [
+          "P1",
+          0.23905
+        ]
+      ],
+      "new": [
+        "P7",
+        "P8"
+      ],
+      "coverage": 1,
+      "score": 5
+    },
+    {
+      "id": 3,
+      "parent": 0,
+      "action": "draft",
+      "query": "bad channel EMG fault reconstruction",
+      "hits": [
+        [
+          "P3",
+          0.51299
+        ],
+        [
+          "A4",
+          0.44721
+        ],
+        [
+          "P4",
+          0.42164
+        ],
+        [
+          "A1",
+          0.4
+        ],
+        [
+          "A2",
+          0.15811
+        ],
+        [
+          "P2",
+          0.1291
+        ]
+      ],
+      "new": [
+        "P3",
+        "P4",
+        "A1"
+      ],
+      "coverage": 1,
+      "score": 7
+    },
+    {
+      "id": 4,
+      "parent": 0,
+      "action": "draft",
+      "query": "diffusion cache feature reuse",
+      "hits": [
+        [
+          "P9",
+          0.57735
+        ],
+        [
+          "P10",
+          0.22361
+        ]
+      ],
+      "new": [
+        "P9",
+        "P10"
+      ],
+      "coverage": 2,
+      "score": 6
+    },
+    {
+      "id": 5,
+      "parent": 1,
+      "action": "refine",
+      "query": "for informed learning muscular emg estimation",
+      "hits": [
+        [
+          "P2",
+          0.70711
+        ],
+        [
+          "A2",
+          0.28868
+        ],
+        [
+          "P1",
+          0.21822
+        ],
+        [
+          "P4",
+          0.19245
+        ],
+        [
+          "P6",
+          0.19245
+        ],
+        [
+          "A1",
+          0.18257
+        ]
+      ],
+      "new": [],
+      "coverage": 0,
+      "score": 0
+    },
+    {
+      "id": 6,
+      "parent": 5,
+      "action": "repair",
+      "query": "noise simulation",
+      "hits": [
+        [
+          "P5",
+          0.343
+        ],
+        [
+          "P10",
+          0.15811
+        ]
+      ],
+      "new": [
+        "P5"
+      ],
+      "coverage": 1,
+      "score": 3
+    },
+    {
+      "id": 7,
+      "parent": 1,
+      "action": "refine",
+      "query": "conditional contact flow flowforce emg estimation",
+      "hits": [
+        [
+          "P1",
+          0.65465
+        ],
+        [
+          "P7",
+          0.30861
+        ],
+        [
+          "A2",
+          0.28868
+        ],
+        [
+          "P8",
+          0.2582
+        ],
+        [
+          "P2",
+          0.2357
+        ],
+        [
+          "A4",
+          0.13608
+        ]
+      ],
+      "new": [],
+      "coverage": 0,
+      "score": 0
+    },
+    {
+      "id": 8,
+      "parent": 7,
+      "action": "repair",
+      "query": "force from generator hand conditional contact",
+      "hits": [
+        [
+          "P1",
+          0.65465
+        ],
+        [
+          "A2",
+          0.28868
+        ],
+        [
+          "P2",
+          0.2357
+        ],
+        [
+          "P7",
+          0.1543
+        ],
+        [
+          "P8",
+          0.1291
+        ]
+      ],
+      "new": [],
+      "coverage": 0,
+      "score": 0
+    }
+  ]
+}

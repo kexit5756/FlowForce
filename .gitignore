@@ -6,3 +6,5 @@ course/runs/
 work_dir/*/eval_results/
 work_dir/*/*.log
 work_dir/*/*.csv
+
+/results/

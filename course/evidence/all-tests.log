@@ -1,0 +1,19 @@
+test_duplicate_ids (agent.test_review.EvidenceTests.test_duplicate_ids) ... ok
+test_replay (agent.test_review.EvidenceTests.test_replay) ... ok
+test_unseen_reference (agent.test_review.EvidenceTests.test_unseen_reference) ... ok
+test_batch_and_changed_window (flowcache.test_sample.CacheEquivalence.test_batch_and_changed_window) ... ok
+test_invalid_counts (flowcache.test_sample.CacheEquivalence.test_invalid_counts) ... ok
+test_training_rejected (flowcache.test_sample.CacheEquivalence.test_training_rejected) ... ok
+test_both_r2 (course.test_course.Metrics.test_both_r2) ... ok
+test_constant (course.test_course.Metrics.test_constant) ... ok
+test_invalid (course.test_course.Metrics.test_invalid) ... ok
+test_fallback (course.test_course.Retrieval.test_fallback) ... ok
+test_no_false_positive (course.test_course.Retrieval.test_no_false_positive) ... ok
+test_path (course.test_course.Retrieval.test_path) ... ok
+test_prior_art_stop (course.test_course.Retrieval.test_prior_art_stop) ... ok
+test_synonym (course.test_course.Retrieval.test_synonym) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.174s
+
+OK

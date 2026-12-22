@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 import numpy as np
-from course.agent.search import search, tokens
+from agent.search import search, tokens
 from course.check_metrics import scores
 
 class Retrieval(unittest.TestCase):
@@ -12,12 +12,12 @@ class Retrieval(unittest.TestCase):
         self.assertIn('P1',r['full'])
         self.assertEqual(len(r['steps']),1)
     def test_fallback(self):
-        with patch('course.agent.search.online',side_effect=TimeoutError('offline')):
+        with patch('agent.search.online',side_effect=TimeoutError('offline')):
             r=search('肌电 通道故障',3,['crossref'])
         self.assertTrue(r['steps'][0]['errors'])
         self.assertTrue(r['records'])
     def test_no_false_positive(self):
-        with patch('course.agent.search.online',return_value=[('EMG hand force shared noise','https://example.org')]*2):
+        with patch('agent.search.online',return_value=[('EMG hand force shared noise','https://example.org')]*2):
             r=search('EMG hand force',3,['crossref'])
         self.assertEqual(len(r['fetched']),1)
         self.assertFalse(r['full'])
