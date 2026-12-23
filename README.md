@@ -1,22 +1,22 @@
-# FlowForce 课程项目
+# FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching
 
-**[阅读完整课程报告](report.md)** · [选题表摘要](course/summary.txt) · [相关工作 Agent](course/agent/search.py) · [运行截图](course/evidence/probe.png)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.05279-b31b1b.svg)](https://arxiv.org/abs/2612.05279v2) [![Venue listed by authors](https://img.shields.io/badge/AAAI-2027%20%28author%20listing%29-blue)](https://github.com/QIFENGA/FlowForce#citation)
 
-**【困难（问题）】**前臂表面肌电信号混合了多块肌肉的活动，相似的肌电信号可能对应不同的手部受力分布。传统回归模型只能给出单一预测值，难以反映各区域受力的不确定性。
+## 论文复现与改进
 
-**【创新点（解决方法）】**FlowForce 将手部接触力估计转化为条件流匹配问题，利用肌电特征引导随机噪声生成各区域的接触力，并通过局部一致性约束训练平均速度预测头，使模型一次前向计算即可生成一组受力样本。
+**[课程报告 report.md](report.md)**　[相关工作综述](related_work.md)　[文献检索 Agent](agent/SKILL.md)　[实验数据](course/)　[答辩 PPT](course/slides/FlowForce-course.pptx)
 
-**【原文贡献（Contributions）】**
+同一段前臂肌电对应的手掌和指尖受力可能不同。FlowForce 用条件流匹配学习多区域接触力的联合分布，用平均速度头把一次随机采样压缩到一步。本项目使用作者发布的三套 EMA 权重，在合成信号上验证一步生成、训练梯度和重复采样。真实 PiMForce 测试集精度见论文，尚未独立复测。
 
-① 提出基于条件流匹配的单步随机估力框架，推导最优速度场，并分析预测误差与采样方差之间的关系。
+在同一窗口重复采样时，[改进后的推理程序](flowcache/sample.py)只计算一次条件向量。180 组配对实验的所有输出值和结束时的随机数状态均一致。在本机 CPU 上，纯肌电模型生成 100 个单步样本的中位耗时从 122.088 ms 降至 13.689 ms。只生成一个单步样本时，原程序略快。
 
-② 在三个公开数据集上，点预测精度和概率评分均优于所比较的纯肌电方法，经过目标域微调后，跨用户和跨任务测试也取得提升。
+[![三种输入下生成 100 个样本的时间对比](course/timing.png)](report.md)
 
-③ 发现手掌区域的改善比指尖更明显。在 PiMForce 数据集上，相比 EMGNet，掌区和指尖的 R² 平均分别提高 8.84 和 3.91 个百分点。
+[选题表摘要](course/summary.txt) · [标注创新点的流程图](course/pipeline.png) · [六页论文图解](course/reading/output/pdf/FlowForce.pdf) · [中文精读](course/reading/README.md) · [运行截图](course/run-cache.png) · [课程核对表](course/checklist.md)
 
 ---
 
-# FlowForce
+## Original project
 
 **Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching**
 

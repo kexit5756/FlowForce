@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Search replay  /  regression tests</title>
+<style>body{margin:42px;background:#102433;color:#e3f0f4;font:21px system-ui}h1{font-size:32px;color:#7ae6c6}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:18px/1.52 Menlo,monospace}</style>
+<h1>Search replay  /  regression tests</h1><pre>1 &lt;- 0 draft   score=13  new=P2,P1,A2,P6,A4
+2 &lt;- 0 draft   score= 5  new=P7,P8
+3 &lt;- 0 draft   score= 7  new=P3,P4,A1
+4 &lt;- 0 draft   score= 6  new=P9,P10
+5 &lt;- 1 refine  score= 0  new=-
+6 &lt;- 5 repair  score= 3  new=P5
+7 &lt;- 1 refine  score= 0  new=-
+8 &lt;- 7 repair  score= 0  new=-
+PASS: search tree, source IDs, and exact review bytes
+results/agent/replay.md
+
+test_duplicate_ids (agent.test_review.EvidenceTests.test_duplicate_ids) ... ok
+test_replay (agent.test_review.EvidenceTests.test_replay) ... ok
+test_unseen_reference (agent.test_review.EvidenceTests.test_unseen_reference) ... ok
+test_batch_and_changed_window (flowcache.test_sample.CacheEquivalence.test_batch_and_changed_window) ... ok
+test_invalid_counts (flowcache.test_sample.CacheEquivalence.test_invalid_counts) ... ok
+test_training_rejected (flowcache.test_sample.CacheEquivalence.test_training_rejected) ... ok
+test_both_r2 (course.test_course.Metrics.test_both_r2) ... ok
+test_constant (course.test_course.Metrics.test_constant) ... ok
+test_invalid (course.test_course.Metrics.test_invalid) ... ok
+test_fallback (course.test_course.Retrieval.test_fallback) ... ok
+test_no_false_positive (course.test_course.Retrieval.test_no_false_positive) ... ok
+test_path (course.test_course.Retrieval.test_path) ... ok
+test_prior_art_stop (course.test_course.Retrieval.test_prior_art_stop) ... ok
+test_synonym (course.test_course.Retrieval.test_synonym) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.174s
+
+OK</pre></html>

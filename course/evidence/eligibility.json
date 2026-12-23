@@ -1,0 +1,19 @@
+{
+  "checked": "2026-12-22",
+  "github_api": "https://api.github.com/repos/QIFENGA/FlowForce",
+  "repository": {
+    "full_name": "QIFENGA/FlowForce",
+    "created_at": "2026-12-07T11:01:40Z",
+    "pushed_at": "2026-12-07T11:01:59Z",
+    "private": false,
+    "description": "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching (AAAI).",
+    "default_branch": "main"
+  },
+  "first_commit": "612b4d8f006a57a320b5cf75db4af8029b8d3dc5 2026-12-07T11:01:30Z",
+  "openreview_query": "https://api2.openreview.net/notes/search?term=FlowForce&group=AAAI.org%2F2027%2FConference",
+  "response": {
+    "notes": [],
+    "count": 0
+  },
+  "limits": "Repository creation is not the date visibility was changed. A missing search result does not establish acceptance or rejection."
+}

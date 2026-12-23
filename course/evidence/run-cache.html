@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>EMA checkpoints  /  paired inference timing</title>
+<style>body{margin:42px;background:#102433;color:#e3f0f4;font:21px system-ui}h1{font-size:32px;color:#7ae6c6}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:18px/1.52 Menlo,monospace}</style>
+<h1>EMA checkpoints  /  paired inference timing</h1><pre>CPU arm64 | Darwin 25.2.0 | Python 3.12.14 | PyTorch 2.5.1
+Synthetic inputs | batch 1 | 2 threads | 10 paired runs | median time per S draws
+emg: strict EMA OK, parameters=4760376
+  S=  1 K= 1        1.291 -&gt;     1.364 ms    0.95x   max_abs=0
+  S=  8 K= 1       10.356 -&gt;     2.525 ms    4.10x   max_abs=0
+  S=100 K= 1      122.088 -&gt;    13.689 ms    8.92x   max_abs=0
+  S=  1 K=10       12.315 -&gt;     2.343 ms    5.26x   max_abs=0
+  S=  8 K= 4       38.858 -&gt;     5.067 ms    7.67x   max_abs=0
+  S=  8 K=10       97.505 -&gt;    10.785 ms    9.04x   max_abs=0
+emg_angles: strict EMA OK, parameters=6883256
+  S=  1 K= 1        4.625 -&gt;     4.701 ms    0.98x   max_abs=0
+  S=  8 K= 1       37.136 -&gt;     5.657 ms    6.56x   max_abs=0
+  S=100 K= 1      466.523 -&gt;    17.870 ms   26.11x   max_abs=0
+  S=  1 K=10       48.949 -&gt;     6.172 ms    7.93x   max_abs=0
+  S=  8 K= 4      151.949 -&gt;     9.109 ms   16.68x   max_abs=0
+  S=  8 K=10      376.066 -&gt;    15.494 ms   24.27x   max_abs=0
+emg_3d: strict EMA OK, parameters=5875768
+  S=  1 K= 1        1.886 -&gt;     1.939 ms    0.97x   max_abs=0
+  S=  8 K= 1       14.844 -&gt;     2.964 ms    5.01x   max_abs=0
+  S=100 K= 1      185.907 -&gt;    16.244 ms   11.45x   max_abs=0
+  S=  1 K=10       17.869 -&gt;     3.016 ms    5.92x   max_abs=0
+  S=  8 K= 4       57.533 -&gt;     6.170 ms    9.32x   max_abs=0
+  S=  8 K=10      146.048 -&gt;    13.052 ms   11.19x   max_abs=0
+PASS 180 pairs, 1088640 scalar comparisons, identical RNG state</pre></html>
