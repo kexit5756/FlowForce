@@ -206,9 +206,11 @@ python course/relative.py
 
 当 $S=K=1$ 时，原程序也只编码一次，增加检查和封装后略慢。实际部署可保留原单步路径，只在确实存在重复计算时使用复用版本。以上结论限于该 CPU 测试，无法直接推算 GPU 端到端延迟。
 
-![配对推理运行日志截图](course/run-cache.png)
+[首轮运行日志](course/evidence/cache.log) · [上表与图表的逐轮数据](course/timing.csv) · [边界条件测试](flowcache/test_sample.py)
 
-[完整运行日志](course/evidence/cache.log) · [逐轮原始数据](course/timing.csv) · [边界条件测试](flowcache/test_sample.py)
+**Apple M4 终端复测。** 在同一台 Mac 上重新运行 `python -m flowcache.benchmark`，180 组配对再次全部通过。纯肌电模型生成 100 个单步样本的中位耗时从 121.788 ms 降至 13.613 ms，加速 8.95 倍。两次运行的输入种子、采样种子与一致性检查结果相同，计时略有波动。[本次复测的逐轮数据](course/evidence/timing-m4.csv)对应下方终端截图。
+
+![Mac 终端实测，180 组配对通过，1,088,640 个数值逐项相等](course/run-cache.png)
 
 ### 6.3　用 Agent 查找相关工作
 
