@@ -298,4 +298,3 @@ python -m unittest -v agent.test_review flowcache.test_sample course.test_course
 1. Han Xu, Yu Zhu. [FlowForce](https://arxiv.org/abs/2612.05279v2). [代码与三套预训练模型](https://github.com/QIFENGA/FlowForce)。
 2. [PiMForce](https://pimforce.hcitech.org/)、[Flow Matching](https://arxiv.org/abs/2210.02747)、[MeanFlow](https://arxiv.org/abs/2505.13447)。其余论文与专利见[综述参考文献](related_work.md#参考文献)。
 3. [李宏毅机器学习 2026 春季课程](https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php)与 [AIDE](https://arxiv.org/abs/2502.13138) 提供搜索策略设计思路。
-4. 仓库主页与报告章节参考 [ShiftLUT 课程项目](https://github.com/debug-zhuweijian/ShiftLUT/tree/fe88c213861e222d309d4f041991c21365b5ade4)。
